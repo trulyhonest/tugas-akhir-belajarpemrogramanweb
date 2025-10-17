@@ -1,0 +1,186 @@
+/* Reset dan Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-primary: #1e3a29; /* Hijau Tua/Militer */
+    --color-secondary: #c99700; /* Emas/Kuning Khas */
+    --color-text: #333;
+    --color-bg-light: #f4f4f9;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--color-bg-light);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Merriweather', serif;
+    color: var(--color-primary);
+}
+
+/* Header & Navigasi */
+header {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.header-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5em;
+    color: white; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 5px 0;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--color-secondary);
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+/* Hero Section */
+.hero {
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 60px;
+    padding: 50px 20px 0px;
+    
+}
+
+.hero h2 {
+    font-size: 1.6em;
+    font-style: italic;
+    color:var(--color-primary);
+}
+
+/* Layout Utama */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    width: 90%;
+    gap: 30px;
+}
+
+/* Styling Card (Konten dan Sidebar) */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Bayangan yang lebih dalam */
+    transition: transform 0.3s;
+}
+
+
+/* Konten Kiri */
+#content {
+    flex: 3;
+    min-width: 60%;
+}
+
+#content article {
+    margin-bottom: 25px;
+}
+
+/* Sidebar Kanan */
+aside {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+}
+
+.sidebar-card {
+    background-color: #d1eadb; /* Warna kontras untuk sidebar */
+    padding : 20px;
+    text-align: center;
+    border-radius : 12px;
+}
+
+.sidebar-card h2 {
+    color: var(--color-primary);
+    
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.img-wrapper {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+aside img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.tokoh-caption {
+    font-size: 1.2em;
+    margin-top: 8px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.tokoh-title {
+    font-style: italic;
+    color: #666;
+}
+
+/* Footer */
+.footer-custom {
+    background-color: var(--color-primary);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* Responsif Sederhana */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        width: 95%;
+    }
+
+     .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .header-container h1 {
+        margin-bottom: 15px;
+    }
+    
+    nav ul {
+        gap: 15px;
+    }
+}
